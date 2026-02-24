@@ -1,0 +1,152 @@
+/* ===== FONDO ANIMADO PROFESIONAL ===== */
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+
+    background: radial-gradient(ellipse at center, #36237e 0%, #4c70cb 50%, #0d2416 100%);
+    animation: respirar 6s ease-in-out infinite alternate;
+}
+
+
+
+/* ===== TITULO ===== */
+
+.titulo {
+    position: absolute;
+    top: 20px;
+    text-align: center;
+    font-size: 1.6rem;
+    font-weight: bold;
+    color: #e8d28a;
+    letter-spacing: 3px;
+    text-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
+
+/* ===== CARA PIÑA ===== */
+
+.cara {
+    position: relative;
+    width: 280px;
+    height: 320px;
+    background: #f4a742;
+    border-radius: 50% 50% 45% 45%;
+    box-shadow: inset -10px -10px 20px rgba(0,0,0,0.2),
+                0 20px 40px rgba(0,0,0,0.4);
+}
+
+/* ===== SOMBRERO ===== */
+
+.sombrero {
+    position: absolute;
+    top: -70px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 200px;
+    height: 70px;
+    background: #2b2b2b;
+    border-radius: 50%;
+}
+
+.sombrero::after {
+    content: "";
+    position: absolute;
+    top: -60px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 110px;
+    height: 70px;
+    background: #2b2b2b;
+    border-radius: 10px;
+}
+
+/* ===== OJOS ===== */
+
+.ojo {
+    position: absolute;
+    top: 100px;
+    width: 35px;
+    height: 35px;
+    background: black;
+    border-radius: 50%;
+}
+
+.ojo1 { left: 70px; }
+.ojo2 { right: 70px; }
+
+/* ===== BOCA ===== */
+
+.boca {
+    position: absolute;
+    bottom: 70px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 40px;
+    border-bottom: 5px solid black;
+    border-radius: 50%;
+}
+
+/* ===== MOSTACHO ORIGINAL ESTILO MONOPOLY ===== */
+
+.mustache-scaler {
+    position: absolute;
+    top: 150px;
+    left: 50%;
+    transform: translateX(-50%) scale(0.45);
+    z-index: 20;
+}
+
+.mustache {
+    width: 180px;
+    height: 180px;
+    left: -315px;
+    top: -120px;
+    border-radius: 50%;
+    position: absolute;
+    color: black;
+    filter: drop-shadow(0 5px 5px rgba(0,0,0,0.25));
+    box-shadow:
+        150px 240px 0 0 currentColor,
+        300px 240px 0 0 currentColor;
+}
+
+.mustache::before {
+    content: " ";
+    position: absolute;
+    left: 30px;
+    top: 120px;
+    width: 210px;
+    height: 120px;
+    border-bottom: solid 180px currentColor;
+    border-radius: 0 0 0 100%;
+    transform-origin: right 210px;
+    animation: bigoteIzq 1.2s ease-in-out infinite;
+}
+
+.mustache::after {
+    content: " ";
+    position: absolute;
+    left: 390px;
+    top: 120px;
+    width: 210px;
+    height: 120px;
+    border-bottom: solid 180px currentColor;
+    border-radius: 0 0 100% 0;
+    transform-origin: left 210px;
+    animation: bigoteDer 1.2s ease-in-out infinite;
+}
+
+@keyframes bigoteIzq {
+    0%, 100% { transform: rotate(-50deg); }
+    50%      { transform: rotate(-30deg); }
+}
+
+@keyframes bigoteDer {
+    0%, 100% { transform: rotate(50deg); }
+    50%      { transform: rotate(30deg); }
+}
